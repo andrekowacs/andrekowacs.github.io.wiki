@@ -15,7 +15,7 @@
 ## Linear Algebra
 
 - [Lista 2 (Transformações Lineares)](/algebralinear/lista2-resol.pdf)
-- [Lista 3 (Funcionais Lineares)](/algebralinear/lista3-resol.pdf)
-- [Lista 4 (Funcionais Lineares)](/algebralinear/lista4-resol.pdf)
+- [Lista 3 (Funcionais Lineares)](algebralinear/lista3-resol.pdf)
+- [Lista 4 (Funcionais Lineares)](algebralinear/lista4-resol.pdf)
 
 
