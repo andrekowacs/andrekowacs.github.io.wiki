@@ -1,16 +1,15 @@
 <p align="center">
   <a href="https://example.com/">
-    <img src="https://d1lxw433sfxlv8.cloudfront.net/posts/486x270_7bbd54900f68a2157f58e8d870272619.JPG" alt="Logo" width=100 height=100>
+    <img src=res/foo.png alt="Logo" width=200 height=200>
   </a>
 
   <h3 align="center">Research Papers</h3>
 
   <p align="center">
     Interests and Themes
-    <br>
-    <a href="https://reponame/issues/new?template=bug.md">Report bug</a>
-    ·
-    <a href="https://reponame/issues/new?template=feature.md&labels=feature">Request feature</a>
+    </p align="center">
+    Discrete dynamical systems, Ergodic Theory
+   </p>
   </p>
 </p>
 
@@ -18,7 +17,7 @@
 ## Papers
 
 - [Introduction to Julia Sets](https://docs.ufpr.br/~ewkaras/ic/AndreKowacs2018.pdf)
-- [Paper2](#exercises)
-
+- [Studies on the Pea Pattern Sequence ](https://arxiv.org/abs/1708.06452)
+- [Grupos de Lie]()
 
 

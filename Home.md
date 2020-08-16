@@ -8,7 +8,7 @@
   <p align="center">
     Random Millenial Description
     <br>
-    <a href="https://reponame/issues/new?template=bug.md">Report bug</a>
+    <a href=#foo.png>Report bug</a>
     ·
     <a href="https://reponame/issues/new?template=feature.md&labels=feature">Request feature</a>
   </p>
@@ -43,4 +43,4 @@ Editor preferences are available in the [editor config](https://reponame/blob/ma
 
 ## Thanks
 
-Some Text
+
