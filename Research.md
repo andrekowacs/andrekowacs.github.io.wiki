@@ -17,7 +17,7 @@
 
 ## Papers
 
-- [Paper1](https://reponame/blob/master/editorconfig)
+- [Introduction to Julia Sets](https://docs.ufpr.br/~ewkaras/ic/AndreKowacs2018.pdf)
 - [Paper2](#exercises)
 
 
