@@ -19,5 +19,5 @@
 - [Introduction to Julia Sets](https://docs.ufpr.br/~ewkaras/ic/AndreKowacs2018.pdf)
 - [Studies on the Pea Pattern Sequence ](https://arxiv.org/abs/1708.06452)
 - [Grupos de Lie](artigos/main.pdf)
-
+- <a href="C:\Users\andre\Documents\andrekowacs.github.io.wiki\artigos\main.pdf" target="_blank">Grupos de Lie.</a>
 
