@@ -18,6 +18,6 @@
 
 - [Introduction to Julia Sets](https://docs.ufpr.br/~ewkaras/ic/AndreKowacs2018.pdf)
 - [Studies on the Pea Pattern Sequence ](https://arxiv.org/abs/1708.06452)
--  [Grupos de Lie](https://andrekowacs.github.io/artigos/main.pdf) 
-<!-- - <a href="https://andrekowacs.github.io/artigos/main.pdf" target="_blank">Grupos de Lie.</a> -->
+- [Grupos de Lie](https://andrekowacs.github.io/research/artigos/main.pdf) 
+
 
