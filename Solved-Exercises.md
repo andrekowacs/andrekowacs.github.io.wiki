@@ -28,4 +28,4 @@
 ## Measure Theory and Lp spaces
 
 -[The Elements of Integration
-and Lebesgue Measure, ROBERT G. BARTLE, Chapter 4](solvedExercises/Bartle/Bartle exercícios capítulo 4.pdf)
+and Lebesgue Measure, ROBERT G. BARTLE, Chapter 4](https://andrekowacs.github.io/solvedExercises/Bartle/Bartle exercícios capítulo 4.pdf)
