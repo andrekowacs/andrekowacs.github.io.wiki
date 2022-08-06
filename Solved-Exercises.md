@@ -23,3 +23,9 @@
 - [Lista 8 (Espaços com produto interno)](https://andrekowacs.github.io/solvedExercises/algebralinear/lista8-resol.pdf)
 - [Lista 9 (Formas bilineares)](https://andrekowacs.github.io/solvedExercises/algebralinear/lista9-resol.pdf)
 - [Lista 10 (Produto tensorial)](https://andrekowacs.github.io/solvedExercises/algebralinear/lista10-resol.pdf)
+
+
+## Measure Theory and Lp spaces
+
+-[The Elements of Integration
+and Lebesgue Measure, ROBERT G. BARTLE, Chapter 4](solvedExercises/Bartle/Bartle exercícios capítulo 4.pdf)
